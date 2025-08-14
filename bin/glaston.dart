@@ -1,7 +1,4 @@
 import 'package:glaston/glaston.dart';
-import 'package:glaston/src/gtk/application_window.dart';
-import 'package:glaston/src/gtk/label.dart';
-import 'package:glaston/src/gtk/window.dart';
 
 void main(List<String> args) {
   initGtk();
@@ -24,5 +21,5 @@ void main(List<String> args) {
     window.present();
   });
 
-  app.run(args: args);
+  app.run(args);
 }

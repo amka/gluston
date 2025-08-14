@@ -81,8 +81,8 @@ class GtkApplication {
             event.application.nativePointer.address == nativePointer.address,
       );
 
-  int run({List<String> args = const []}) =>
-      gApplicationRun(nativePointer.cast(), args);
+  int run([List<String>? args]) =>
+      gApplicationRun(nativePointer.cast(), args ?? []);
 
   void destroy() => gObjectUnref(nativePointer.cast());
 }
